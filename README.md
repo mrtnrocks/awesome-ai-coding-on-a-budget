@@ -535,3 +535,14 @@ Contributions are welcome! If you know of high-quality tools, proxies, local run
 ## License
 
 Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.
+
+
+## GrexLabs
+
+**Website:** [GrexLabs](https://grexlabs.in)  
+**GitHub:** [grexlabs/Grexlabs](https://github.com/grexlabs/Grexlabs)  
+**API:** https://api.grexlabs.in/v1  
+
+OpenAI-compatible LLM API gateway routing 304+ models from 25 labs through one endpoint.
+
+**Free Tier:** Unlimited | **21 free models** | No API key | No credit card
