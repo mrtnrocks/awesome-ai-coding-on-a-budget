@@ -120,6 +120,7 @@ You must use local gateways and proxy daemons to run AI coding tools at scale. G
 * **[CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)**: Fast background daemon written in Go. It helps developers with multiple paid subscriptions. It receives API requests at `localhost:8317` and retries requests with alternate credentials when HTTP 429 rate limit errors occur.
 * **[LiteLLM](https://github.com/BerriAI/litellm)**: Python proxy server for backend development. It converts 100 or more LLM APIs into the OpenAI format. It gives virtual API keys, team spend limits, load balancing, and access controls.
 * **[Manifest](https://github.com/mnfst/manifest)** ([manifest.build](https://manifest.build/)): Open-source LLM router for AI agents. It supports 300 or more models across 32 providers. It includes custom routing rules, payload logging, cost tracking, and automatic request corrections.
+* **[ai-panel](https://github.com/ai-dashboad/ai-panel)**: Self-hosted AI API gateway and token relay written in Go (Kratos) with a React console, released under the MIT license. It exposes OpenAI- and Anthropic-compatible endpoints, keeps a pool of upstream keys with automatic failover, applies per-key rate limits, and meters usage with prepaid billing.
 
 ---
 
