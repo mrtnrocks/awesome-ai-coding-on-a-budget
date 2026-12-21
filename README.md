@@ -188,6 +188,7 @@ You must optimize tokens in two ways: **Input Compression** (remove git noise, p
 * **[Headroom](https://github.com/headroomlabs-ai/headroom)** ([headroom.ai](https://headroom.ai)): Open-source context optimization tool. It uses AST code compression (`CodeCompressor`), JSON object reduction (`SmartCrusher`), and neural log compression (`Kompress-base`). It includes **Content-Centric Retrieval (CCR)** so that the model can fetch full uncompressed data with the `headroom_retrieve` tool call.
 * **[WOZCODE](https://www.wozcode.com/)** ([GitHub](https://github.com/WithWoz/wozcode-plugin)): Plugin for Claude Code CLI (`WithWoz/wozcode-plugin`). It runs locally and replaces default terminal file inspection tools with AST-aware tools (`woz:code`). It reduces token usage by 25% to 55%.
 * **[The Token Company (TTC)](https://thetokencompany.com)** ([GitHub Python](https://github.com/the-token-company/the-token-company-python) | [GitHub Node](https://github.com/the-token-company/the-token-company-node)): Cloud middleware service. It uses neural networks (`bear-1` and `bear-1.2`) to compress up to 100,000 input tokens in under 100ms with 40% to 66% size reduction.
+* **[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)**: Local, zero-dependency Rust CLI that compresses prompts/context before sending (fenced code untouched), estimates tokens, dedupes logs, compacts JSON, summarizes long chats, and tracks usage budgets so Claude limits last longer. No network or API key; MIT, on crates.io (`cargo install claude-limit-saver`).
 
 ---
 
